@@ -1,6 +1,6 @@
 // Shared helpers: every statistic in the dashboard is derived from the JSON data.
 
-export const ATTENDANCE_THRESHOLD = 80; // % - below this is at risk
+export const ATTENDANCE_THRESHOLD = 75; // % - below this is at risk
 export const MARKS_THRESHOLD = 40; // % - average below this is at risk
 
 export function getAverageMarks(student) {
