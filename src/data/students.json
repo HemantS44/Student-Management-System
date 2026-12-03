@@ -1,0 +1,363 @@
+
+[
+  {
+    "id": 101,
+    "name": "Aarav Sharma",
+    "class": "MCA I",
+    "attendance": 85,
+    "marks": {
+      "Math": 78,
+      "Science": 85,
+      "English": 72,
+      "Computer": 90,
+      "DBMS": 95
+    },
+    "assignments": {
+      "completed": 8,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 102,
+    "name": "Priya Patil",
+    "class": "MCA I",
+    "attendance": 92,
+    "marks": {
+      "Math": 88,
+      "Science": 90,
+      "English": 85,
+      "Computer": 95,
+      "DBMS": 92
+    },
+    "assignments": {
+      "completed": 10,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 103,
+    "name": "Rohan Verma",
+    "class": "MCA I",
+    "attendance": 65,
+    "marks": {
+      "Math": 55,
+      "Science": 60,
+      "English": 58,
+      "Computer": 62,
+      "DBMS": 65
+    },
+    "assignments": {
+      "completed": 6,
+      "total": 10
+    },
+    "status": "At Risk"
+  },
+  {
+    "id": 104,
+    "name": "Sneha Joshi",
+    "class": "MCA II",
+    "attendance": 88,
+    "marks": {
+      "Math": 92,
+      "Science": 86,
+      "English": 90,
+      "Computer": 95,
+      "DBMS": 89
+    },
+    "assignments": {
+      "completed": 9,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 105,
+    "name": "Karan Mehta",
+    "class": "MCA II",
+    "attendance": 70,
+    "marks": {
+      "Math": 35,
+      "Science": 42,
+      "English": 38,
+      "Computer": 45,
+      "DBMS": 40
+    },
+    "assignments": {
+      "completed": 4,
+      "total": 10
+    },
+    "status": "At Risk"
+  },
+  {
+    "id": 106,
+    "name": "Ananya Desai",
+    "class": "MCA II",
+    "attendance": 95,
+    "marks": {
+      "Math": 90,
+      "Science": 94,
+      "English": 88,
+      "Computer": 96,
+      "DBMS": 92
+    },
+    "assignments": {
+      "completed": 10,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 107,
+    "name": "Vikram Singh",
+    "class": "MCA I",
+    "attendance": 78,
+    "marks": {
+      "Math": 68,
+      "Science": 72,
+      "English": 65,
+      "Computer": 75,
+      "DBMS": 70
+    },
+    "assignments": {
+      "completed": 7,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 108,
+    "name": "Isha Kulkarni",
+    "class": "MCA II",
+    "attendance": 68,
+    "marks": {
+      "Math": 80,
+      "Science": 82,
+      "English": 78,
+      "Computer": 85,
+      "DBMS": 88
+    },
+    "assignments": {
+      "completed": 8,
+      "total": 10
+    },
+    "status": "At Risk"
+  },
+  {
+    "id": 109,
+    "name": "Aditya Rao",
+    "class": "MCA I",
+    "attendance": 90,
+    "marks": {
+      "Math": 40,
+      "Science": 35,
+      "English": 42,
+      "Computer": 38,
+      "DBMS": 45
+    },
+    "assignments": {
+      "completed": 5,
+      "total": 10
+    },
+    "status": "At Risk"
+  },
+  {
+    "id": 110,
+    "name": "Neha Gupta",
+    "class": "MCA II",
+    "attendance": 86,
+    "marks": {
+      "Math": 82,
+      "Science": 88,
+      "English": 84,
+      "Computer": 90,
+      "DBMS": 86
+    },
+    "assignments": {
+      "completed": 9,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 111,
+    "name": "Rahul More",
+    "class": "MCA I",
+    "attendance": 72,
+    "marks": {
+      "Math": 60,
+      "Science": 65,
+      "English": 58,
+      "Computer": 68,
+      "DBMS": 62
+    },
+    "assignments": {
+      "completed": 6,
+      "total": 10
+    },
+    "status": "At Risk"
+  },
+  {
+    "id": 112,
+    "name": "Pooja Nair",
+    "class": "MCA II",
+    "attendance": 94,
+    "marks": {
+      "Math": 95,
+      "Science": 90,
+      "English": 92,
+      "Computer": 96,
+      "DBMS": 94
+    },
+    "assignments": {
+      "completed": 10,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 113,
+    "name": "Sahil Khan",
+    "class": "MCA I",
+    "attendance": 82,
+    "marks": {
+      "Math": 75,
+      "Science": 70,
+      "English": 78,
+      "Computer": 80,
+      "DBMS": 74
+    },
+    "assignments": {
+      "completed": 8,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 114,
+    "name": "Meera Shah",
+    "class": "MCA II",
+    "attendance": 60,
+    "marks": {
+      "Math": 45,
+      "Science": 50,
+      "English": 48,
+      "Computer": 55,
+      "DBMS": 52
+    },
+    "assignments": {
+      "completed": 4,
+      "total": 10
+    },
+    "status": "At Risk"
+  },
+  {
+    "id": 115,
+    "name": "Arjun Reddy",
+    "class": "MCA I",
+    "attendance": 89,
+    "marks": {
+      "Math": 85,
+      "Science": 80,
+      "English": 82,
+      "Computer": 88,
+      "DBMS": 90
+    },
+    "assignments": {
+      "completed": 9,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 116,
+    "name": "Kavya Iyer",
+    "class": "MCA II",
+    "attendance": 76,
+    "marks": {
+      "Math": 72,
+      "Science": 75,
+      "English": 78,
+      "Computer": 80,
+      "DBMS": 74
+    },
+    "assignments": {
+      "completed": 7,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 117,
+    "name": "Manav Joshi",
+    "class": "MCA I",
+    "attendance": 73,
+    "marks": {
+      "Math": 80,
+      "Science": 85,
+      "English": 82,
+      "Computer": 88,
+      "DBMS": 90
+    },
+    "assignments": {
+      "completed": 8,
+      "total": 10
+    },
+    "status": "At Risk"
+  },
+  {
+    "id": 118,
+    "name": "Riya Sinha",
+    "class": "MCA II",
+    "attendance": 91,
+    "marks": {
+      "Math": 30,
+      "Science": 35,
+      "English": 38,
+      "Computer": 32,
+      "DBMS": 40
+    },
+    "assignments": {
+      "completed": 5,
+      "total": 10
+    },
+    "status": "At Risk"
+  },
+  {
+    "id": 119,
+    "name": "Dev Malhotra",
+    "class": "MCA I",
+    "attendance": 87,
+    "marks": {
+      "Math": 78,
+      "Science": 82,
+      "English": 80,
+      "Computer": 85,
+      "DBMS": 88
+    },
+    "assignments": {
+      "completed": 9,
+      "total": 10
+    },
+    "status": "Good Standing"
+  },
+  {
+    "id": 120,
+    "name": "Simran Kaur",
+    "class": "MCA II",
+    "attendance": 69,
+    "marks": {
+      "Math": 55,
+      "Science": 60,
+      "English": 58,
+      "Computer": 62,
+      "DBMS": 65
+    },
+    "assignments": {
+      "completed": 6,
+      "total": 10
+    },
+    "status": "At Risk"
+  }
+]
